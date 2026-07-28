@@ -30,8 +30,8 @@ detect_ostype() {
       PLATFORM='MAC';;
     linux*	) 
       PLATFORM='LNX'
-      sudo apt install vim
-      sudo apt install curl
+      sudo apt update && sudo apt install -y vim
+      sudo apt install -y curl
       ;;
     *       ) echo "Un-Supported: $OSTYPE"; exit $E_XOS;;
   esac
